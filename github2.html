@@ -1,0 +1,200 @@
+
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hotspot Cafe</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff7ef;
+      color: #3b2418;
+    }
+
+    header {
+      background: #4b2e1f;
+      color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffb86b;
+    }
+
+    .hero {
+      padding: 100px 20px;
+      text-align: center;
+      background: linear-gradient(#00000088, #00000088),
+      url("https://images.unsplash.com/photo-1509042239860-f550ce710b93") center/cover;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 55px;
+    }
+
+    .btn {
+      background: #d9822b;
+      color: white;
+      padding: 12px 28px;
+      border-radius: 25px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #b7651c;
+    }
+
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      width: 250px;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px #00000025;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card h3 {
+      color: #d9822b;
+    }
+
+    input, textarea {
+      width: 80%;
+      max-width: 400px;
+      padding: 12px;
+      margin: 8px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    footer {
+      background: #4b2e1f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>☕ Hotspot Cafe</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Welcome to Hotspot Cafe</h1>
+  <p>Fresh Coffee • Tasty Snacks • Cozy Vibes</p>
+  <button class="btn" onclick="showOffer()">Today’s Offer</button>
+</div>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Hotspot Cafe is the perfect place to relax, enjoy delicious coffee,
+    tasty snacks, and spend quality time with friends.
+  </p>
+</section>
+
+<section id="menu">
+  <h2>Our Menu</h2>
+  <div class="menu">
+    <div class="card">
+      <h3>Hot Coffee</h3>
+      <p>Classic fresh brewed coffee.</p>
+      <strong>₹99</strong>
+    </div>
+
+    <div class="card">
+      <h3>Cold Coffee</h3>
+      <p>Chilled coffee with creamy taste.</p>
+      <strong>₹149</strong>
+    </div>
+
+    <div class="card">
+      <h3>Veg Sandwich</h3>
+      <p>Fresh and crispy cafe sandwich.</p>
+      <strong>₹129</strong>
+    </div>
+
+    <div class="card">
+      <h3>Chocolate Brownie</h3>
+      <p>Soft, sweet, and chocolaty.</p>
+      <strong>₹119</strong>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Book Your Table</h2>
+  <input type="text" id="name" placeholder="Enter your name"><br>
+  <input type="number" id="people" placeholder="Number of people"><br>
+  <textarea id="message" placeholder="Any special request"></textarea><br>
+  <button class="btn" onclick="bookTable()">Book Now</button>
+
+  <h3>Contact Us</h3>
+  <p>📍 Main Market, Your City</p>
+  <p>📞 +91 98765 43210</p>
+  <p>📧 hotspotcafe@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Hotspot Cafe. All Rights Reserved.</p>
+</footer>
+
+<script>
+  function showOffer() {
+    alert("Today's Offer: Buy 1 Cold Coffee and get 1 Brownie at 50% off!");
+  }
+
+  function bookTable() {
+    let name = document.getElementById("name").value;
+    let people = document.getElementById("people").value;
+
+    if (name === "" || people === "") {
+      alert("Please enter your name and number of people.");
+    } else {
+      alert("Thank you " + name + "! Your table for " + people + " people has been booked.");
+    }
+  }
+</script>
+
+</body>
+</html>
+```
